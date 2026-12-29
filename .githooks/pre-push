@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lint and type check before a push; CI does not run them on the deploy path.
+set -e
+npm run lint </dev/null
+npm run typecheck </dev/null

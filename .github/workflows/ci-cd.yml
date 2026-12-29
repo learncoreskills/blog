@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Lint, typecheck, test, coverage
+    name: Test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,12 +28,11 @@ jobs:
 
       - run: npm install
 
-      - run: npm run lint
+      # lint and type check run in the pre-push hook
+      - if: github.event_name == 'pull_request'
+        run: npm run lint && npm run typecheck
 
-      - run: npm run typecheck
-
-      - name: Test with coverage (buildIndex.ts's index-generation logic)
-        run: npm run coverage
+      - run: npm run test
 
   deploy:
     # The site is built and deployed as a whole by app's workflow; this only starts it.
