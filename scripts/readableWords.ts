@@ -1,7 +1,7 @@
 /**
  * Readable-word count of a markdown body (058-adsense-compliance, contracts/ad-eligibility.md §1).
- * KEEP IDENTICAL to app/apps/web/src/ads/readableWords.ts — both repos test the same case table
- * (tests/readableWords.test.ts here, src/ads/readableWords.test.ts there) so they cannot drift.
+ * KEEP IDENTICAL to app/apps/web/src/seo/readableWords.ts — both repos test the same case table
+ * (tests/readableWords.test.ts here, src/seo/readableWords.test.ts there) so they cannot drift.
  */
 export function readableWordCount(markdown: string): number {
   const text = markdown

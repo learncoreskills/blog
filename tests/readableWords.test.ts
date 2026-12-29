@@ -4,7 +4,7 @@ import { readableWordCount } from "../scripts/readableWords.ts";
 
 const n = (count: number): string => Array.from({ length: count }, (_, i) => `w${i}`).join(" ");
 
-/** Same table as app/apps/web/src/ads/readableWords.test.ts — the two copies must agree. */
+/** Same table as app/apps/web/src/seo/readableWords.test.ts — the two copies must agree. */
 describe("readableWordCount (parity table)", () => {
   it("counts 299 as 299 and 300 as 300", () => {
     expect(readableWordCount(n(299))).toBe(299);
