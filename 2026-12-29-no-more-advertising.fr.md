@@ -17,7 +17,15 @@ Le site reste gratuit, sans aucune fonction payante. Chaque enfant a les mêmes 
 
 ## Ce qui n'a pas changé
 
-La progression de votre enfant reste enregistrée sur votre propre appareil, et vous pouvez toujours l'exporter. Nous comptons encore les visites des pages destinées aux adultes, jamais sur les écrans où un enfant joue. Nous prévoyons de remplacer cette mesure par une plus simple, sans témoins, et nous vous le dirons quand ce sera fait.
+La progression de votre enfant reste enregistrée sur votre propre appareil, et vous pouvez toujours l'exporter. Nous voulons toujours savoir ce qui est utilisé, et la section suivante explique comment cela fonctionne désormais.
+
+## Compter sans suivre personne
+
+Nous avons aussi retiré l'outil de mesure de Google. Le site ne dépose plus aucun témoin de suivi et n'attribue aucun identifiant à votre navigateur : il n'y a donc plus de message de consentement. Les témoins restés d'avant sont supprimés à votre prochaine visite.
+
+Il reste deux décomptes simples. Les visites des pages destinées aux adultes sont comptées avec un outil sans témoins, jamais chargé sur les écrans où un enfant joue. Les jeux signalent seulement que l'un d'eux a commencé, s'est terminé ou est tombé en panne, avec la matière et le nom du jeu. Aucun nom, âge, réponse ou score n'est envoyé. Ces totaux nous montrent à quels jeux les enfants reviennent et lesquels sont à réparer.
+
+Nous avons également ajouté des règles de sécurité qui limitent ce qu'une page peut charger et qui peut intégrer le site. Pour l'instant, la plus stricte se contente de nous avertir, le temps de vérifier que rien ne casse avant de l'activer. Les logiciels avec lesquels le site est construit sont désormais vérifiés automatiquement pour détecter les failles de sécurité connues.
 
 ## Jouer sans internet
 

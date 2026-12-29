@@ -20,8 +20,11 @@ jobs:
           cache-dependency-path: "package-lock.json"
       - run: npm install
       - run: npm run coverage
+      - name: Dependency audit
+        if: always()
+        run: npm audit --audit-level=high
       - if: failure()
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          [ -n "$DISCORD_WEBHOOK_URL" ] && curl -sS -H 'content-type: application/json' -d "{\"content\":\"❌ **$GITHUB_REPOSITORY** daily tests failed at commit ${GITHUB_SHA:0:7} $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID\"}" "$DISCORD_WEBHOOK_URL"
+          [ -n "$DISCORD_WEBHOOK_URL" ] && curl -sS -H 'content-type: application/json' -d "{\"content\":\"❌ **$GITHUB_REPOSITORY** daily tests or dependency audit failed at commit ${GITHUB_SHA:0:7} $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID\"}" "$DISCORD_WEBHOOK_URL"

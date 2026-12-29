@@ -17,7 +17,15 @@ The site stays free, with no paid features. Every child gets the same games, the
 
 ## What has not changed
 
-Your child's progress is still saved on your own device, and you can still export it. We still count visits to pages meant for adults, never on the screens where a child plays. We plan to replace that measurement with a simpler one that uses no cookies, and we will tell you when it is done.
+Your child's progress is still saved on your own device, and you can still export it. We still want to know what is used, and the next section explains how that now works.
+
+## Counting without following anyone
+
+We have also removed Google's measuring tool. The site now sets no tracking cookie and gives your browser no identifier, so there is no consent message to deal with. Cookies left over from before are deleted on your next visit.
+
+Two simple counts remain. Visits to pages meant for adults are counted with a tool that uses no cookies, and it is never loaded on the screens where a child plays. Games report only that one started, finished or broke, with the subject and the name of the game. No name, age, answer or score is sent. These totals tell us which games children return to and which ones need fixing.
+
+We have also added browser safety rules that limit what a page may load and who may embed the site. For now the strictest of them only warns us, so that we can check nothing breaks before switching it on. The software the site is built from is now checked automatically for known security problems.
 
 ## Playing without internet
 
