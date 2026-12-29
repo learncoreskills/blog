@@ -1,0 +1,128 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint, typecheck, test, coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "npm"
+          cache-dependency-path: "package-lock.json"
+
+      - run: npm install
+
+      - run: npm run lint
+
+      - run: npm run typecheck
+
+      - name: Test with coverage (buildIndex.ts's index-generation logic)
+        run: npm run coverage
+
+  deploy:
+    # 029-independent-deployment (Decision 5/Decision 6, T045): this is blog's own independent
+    # publish step (SC-007/FR-006) — publishes only to distrib's blog/ path, using its own
+    # DISTRIB_DEPLOY_TOKEN (switched from BLOG_DISTRIB_DEPLOY_TOKEN, which never produced a commit in
+    # distrib — 058 research.md §10; owner-approved 2026-10-07), distinct from
+    # subject-math's SUBJECT_MATH_DISTRIB_DEPLOY_TOKEN, so no repo's CI can publish over another's
+    # path. Never triggers, and is never triggered by, app's or subject-math's own workflow —
+    # publishing a new post here requires no framework rebuild/redeploy.
+    name: Publish blog build to learncoreskills/distrib (blog/)
+    needs: quality
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "npm"
+          cache-dependency-path: "package-lock.json"
+
+      - run: npm install
+
+      - run: npm run build
+
+      # Other repos push to distrib too; a push landing between this action's fetch and push is
+      # rejected (non-fast-forward). Concurrency groups cannot span repos, so retry (re-clones distrib).
+      - name: Push build output to learncoreskills/distrib (blog/)
+        id: push1_a
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: dist
+          destination_dir: blog
+          keep_files: false
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }}"
+
+      - name: Wait before retry
+        if: steps.push1_a.outcome == 'failure'
+        run: sleep 20
+
+      - name: Push build output to learncoreskills/distrib (blog/) (retry 1)
+        id: push1_b
+        if: steps.push1_a.outcome == 'failure'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: dist
+          destination_dir: blog
+          keep_files: false
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }}"
+
+      - name: Wait before final retry
+        if: steps.push1_a.outcome == 'failure' && steps.push1_b.outcome == 'failure'
+        run: sleep 45
+
+      - name: Push build output to learncoreskills/distrib (blog/) (retry 2)
+        if: steps.push1_a.outcome == 'failure' && steps.push1_b.outcome == 'failure'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: dist
+          destination_dir: blog
+          keep_files: false
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }}"
+
+      # 058-adsense-compliance T014 (Decision 5): the app prerenders the blog index, article pages and
+      # sitemap from published posts, so a new post needs an app rebuild to go live in sitemap.xml.
+      # Triggers app's CI/CD via workflow_dispatch. Needs a token with "actions: write" on
+      # learncoreskills/app: set the APP_DISPATCH_TOKEN secret (falls back to DISTRIB_DEPLOY_TOKEN).
+      # continue-on-error: the blog is already published; a dispatch failure must not fail this job
+      # (the app's daily schedule still rebuilds it).
+      - name: Trigger app rebuild (workflow_dispatch)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.APP_DISPATCH_TOKEN || secrets.DISTRIB_DEPLOY_TOKEN }}
+        run: gh workflow run ci-cd.yml --repo learncoreskills/app --ref main
