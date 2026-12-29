@@ -31,3 +31,16 @@ Les mêmes règles valent pour un travail réalisé avec l'aide d'un outil d'int
 Le code est partagé sous une licence qui le garde ouvert, et les leçons sous une licence qui permet à d'autres de les réutiliser en citant leur origine. Les personnages et les dessins restent réservés : demandez avant d'en dessiner de nouveaux. Si vous remarquez un problème de sécurité ou de vie privée, écrivez à mail@learncoreskills.com plutôt que de le publier.
 
 **Ce que vous pouvez faire.** Si vous enseignez ou si votre enfant est à l'école primaire et que vous voyez une question peu claire, ou une compétence qui n'a pas encore de bon jeu, dites-le-nous. Il n'est pas nécessaire de savoir programmer pour améliorer le site.
+
+## Deux nouvelles mers : le français et l'anglais
+
+Jusqu'ici il n'y avait qu'une mer, celle des maths. Deux autres sont prêtes à ses côtés : l'une pour les premiers pas en français, l'autre pour les premiers pas en anglais, de la maternelle à la 2e année. Chacune compte trois îles, pour les sons, pour les lettres et les mots, et pour les histoires, avec dix-huit jeux en tout et trois nouveaux amis à trouver.
+
+| Mer | Îles | Nouveaux amis |
+|---|---|---|
+| Français | L'île des Sons, l'île des Lettres, l'île des Histoires | Rimo, Bibi, Lulu |
+| Anglais | La baie des Échos, la crique des Lettres, le pic des Histoires | Ding, Inky, Mimo |
+
+Les enfants peuvent frapper les syllabes, chercher des rimes, construire un mot lettre par lettre ou remettre une phrase dans l'ordre. Dans les jeux d'écoute, l'appareil lit à voix haute dans la langue de la mer. S'il n'a pas de voix pour cette langue, le mot est écrit à la place : le jeu reste jouable. Rien n'est enregistré et rien n'est envoyé.
+
+Les consignes suivent la langue choisie pour le site, tandis que les mots à apprendre restent dans la langue de la mer. Ces mers enseignent la lecture et l'écriture comme à l'école dans cette langue ; ce n'est pas encore un cours de découverte pour un enfant qui ne l'a jamais entendue.
