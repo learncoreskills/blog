@@ -44,5 +44,5 @@ jobs:
     steps:
       - name: Start app's build and deploy
         env:
-          GH_TOKEN: ${{ secrets.APP_DISPATCH_TOKEN }}
+          GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
         run: gh workflow run ci-cd.yml --repo learncoreskills/app --ref main
