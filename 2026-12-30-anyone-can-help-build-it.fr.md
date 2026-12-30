@@ -44,3 +44,17 @@ Jusqu'ici il n'y avait qu'une mer, celle des maths. Deux autres sont prêtes à 
 Les enfants peuvent frapper les syllabes, chercher des rimes, construire un mot lettre par lettre ou remettre une phrase dans l'ordre. Dans les jeux d'écoute, l'appareil lit à voix haute dans la langue de la mer. S'il n'a pas de voix pour cette langue, le mot est écrit à la place : le jeu reste jouable. Rien n'est enregistré et rien n'est envoyé.
 
 Les consignes suivent la langue choisie pour le site, tandis que les mots à apprendre restent dans la langue de la mer. Ces mers enseignent la lecture et l'écriture comme à l'école dans cette langue ; ce n'est pas encore un cours de découverte pour un enfant qui ne l'a jamais entendue.
+
+## Une communauté, prête mais pas encore ouverte
+
+Nous avons aussi préparé une communauté facultative. Un parent pourra inscrire son enfant, qui recevra alors un pseudonyme inventé, verra combien d'autres explorateurs ont trouvé chaque ami et figurera dans un classement mondial et, si le parent choisit un pays, dans le classement de ce pays.
+
+Elle est désactivée, et elle le restera tant que les règles sur les données des enfants n'auront pas été examinées. Rien n'est envoyé depuis votre appareil aujourd'hui.
+
+| Serait envoyé, seulement après l'accord d'un adulte | Jamais envoyé |
+|---|---|
+| Un numéro de joueur aléatoire et un pseudonyme tiré par le site | Le nom ou l'alias de votre enfant |
+| Un pays, seulement si vous en choisissez un | Son âge ou son année de naissance |
+| Les amis que votre enfant a trouvés | Ses réponses et ses scores |
+
+Quitter la communauté supprimera le profil de notre serveur, et les jeux fonctionneront de la même façon avec ou sans elle.

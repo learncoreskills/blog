@@ -44,3 +44,17 @@ Until now there was one sea, for maths. Two more are ready next to it: one for e
 Children can clap out syllables, find rhymes, build a word letter by letter or put a sentence back in order. In the listening games the device reads aloud in the language of the sea. If it has no voice for that language, the word is written instead, so the game still works. Nothing is recorded, and nothing is sent anywhere.
 
 The instructions follow the language you chose for the site, while the words to learn stay in the language of the sea. These seas teach reading and writing as a school would in that language; they are not yet a gentle first course for a child who has never heard it.
+
+## A community, built but not open yet
+
+We have also prepared an optional community. A parent will be able to join for their child, who then receives a made-up nickname, sees how many other explorers have found each friend, and appears in a world ranking and, if the parent chooses a country, a ranking for that country.
+
+It is switched off, and it will stay off until the rules on children's data have been reviewed. Nothing is sent from your device today.
+
+| Would be sent, only after an adult agrees | Never sent |
+|---|---|
+| A random player number and a nickname drawn by the site | Your child's name or alias |
+| A country, only if you pick one | Age or birth year |
+| The friends your child has found | Answers and scores |
+
+Leaving will delete the profile from our server, and games will work the same with or without it.
