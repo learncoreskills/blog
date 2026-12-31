@@ -27,3 +27,7 @@ That last row matters. A graph can be perfectly accurate and still mislead, for 
 **Short, varied sessions**
 
 Each game is ten questions, all different, and fits on a phone screen. Every game is available in English and French.
+
+**How to try it**
+
+Open Chartlands on the sea map, pick a grade and tap any game. Sitting next to your child for the first round helps: ask what the tallest bar stands for, or what would change if one more vote came in. Those two questions do more than the right answer alone.

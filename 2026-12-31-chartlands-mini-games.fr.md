@@ -27,3 +27,7 @@ Cette dernière ligne compte. Un graphique peut être parfaitement exact et trom
 **Des parties courtes et variées**
 
 Chaque jeu compte dix questions, toutes différentes, et tient sur l'écran d'un téléphone. Tous les jeux existent en français et en anglais.
+
+**Pour essayer**
+
+Ouvrez Chartlands sur la carte de la mer, choisissez une année et touchez un jeu. Rester près de votre enfant pendant la première manche aide beaucoup : demandez-lui ce que représente la plus haute barre, ou ce qui changerait avec un vote de plus. Ces deux questions apportent plus que la seule bonne réponse.
