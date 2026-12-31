@@ -1,3 +1,10 @@
+---
+kind: news
+lang: en
+slug: chartlands-mini-games
+reviewed: false
+---
+
 # Chartlands: every graph is something you build
 
 A bar chart is easy to glance at and hard to really understand. So on Chartlands, the island of data, children no longer pick an answer under a picture of a graph: they make the graph, mend it, or catch it telling a fib. Ninety-eight mini-games, from kindergarten to grade 6, are ready for this.
