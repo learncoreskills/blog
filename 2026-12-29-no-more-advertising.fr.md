@@ -7,7 +7,7 @@ reviewed: false
 
 # Fini la publicité
 
-learnCoreSkills n'affiche plus aucune publicité : ni aux enfants, ni aux parents. Il n'y a plus d'annonce sur la page d'accueil, dans les listes de compétences ou sous les articles, ni de message vous demandant d'accepter des témoins publicitaires.
+Imki n'affiche plus aucune publicité : ni aux enfants, ni aux parents. Il n'y a plus d'annonce sur la page d'accueil, dans les listes de compétences ou sous les articles, ni de message vous demandant d'accepter des témoins publicitaires.
 
 ## Ce qui a changé
 

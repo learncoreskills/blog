@@ -6,6 +6,8 @@ slug: terms-page-and-crawlable-home
 
 # A Terms of use page, and a home page that search engines can read
 
+> **Update:** the site has since removed all advertising. No page shows ads.
+
 The site now has a Terms of use page next to Privacy, About and Contact, in English and French,
 linked from the footer on every screen. The plain-HTML copy of the home page, which crawlers read
 when they do not run scripts, also gained a short "About this site" paragraph and the same four

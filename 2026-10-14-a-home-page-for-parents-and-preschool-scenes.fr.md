@@ -13,7 +13,7 @@ Deux choses ont changé cette semaine : le premier écran s'adresse maintenant a
 
 ## Un premier écran pour les adultes aussi
 
-Le premier écran de Learn Core Skills se résumait à une question, « Qui joue ? », et presque rien d'autre. Cela convenait à un enfant, mais n'apprenait rien à un parent. La page d'accueil a maintenant une section écrite pour les adultes et, pour la première fois, une publicité très encadrée juste en dessous.
+Le premier écran d'Imki se résumait à une question, « Qui joue ? », et presque rien d'autre. Cela convenait à un enfant, mais n'apprenait rien à un parent. La page d'accueil a maintenant une section écrite pour les adultes et, pour la première fois, une publicité très encadrée juste en dessous.
 
 **Les enfants passent toujours en premier.** Le choix du profil est exactement où il était, en haut, prêt à servir. Tout ce qui est nouveau se trouve en dessous. Un enfant n'a jamais à faire défiler du texte ou une publicité pour commencer à s'exercer, et si la publicité est lente, bloquée ou absente, le choix du profil ne bouge pas.
 

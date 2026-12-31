@@ -13,7 +13,7 @@ Two things changed this week: the first screen now speaks to parents as well as 
 
 ## A first screen for the adults too
 
-The first screen of Learn Core Skills used to be a single question, "who is playing?", and almost nothing else. That worked for a child, but it told a parent nothing. The home page now has a section written for the adults, and, for the first time, one carefully limited ad beneath it.
+The first screen of Imki used to be a single question, "who is playing?", and almost nothing else. That worked for a child, but it told a parent nothing. The home page now has a section written for the adults, and, for the first time, one carefully limited ad beneath it.
 
 **Children still come first.** The profile picker is exactly where it was, at the top, ready to use. Everything new sits below it. A child never has to scroll past text or an advertisement to start practising, and if the ad is slow, blocked or missing, the picker does not move.
 

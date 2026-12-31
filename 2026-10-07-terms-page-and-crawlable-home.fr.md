@@ -6,6 +6,8 @@ slug: terms-page-and-crawlable-home
 
 # Une page Conditions d'utilisation, et une page d'accueil lisible par les moteurs de recherche
 
+> **Mise à jour :** le site a depuis retiré toute publicité. Aucune page n’affiche d’annonce.
+
 Le site a maintenant une page Conditions d'utilisation à côté de Confidentialité, À propos et
 Contact, en français et en anglais, liée depuis le pied de page de chaque écran. La copie en HTML
 simple de la page d'accueil, lue par les robots qui n'exécutent pas les scripts, contient aussi un

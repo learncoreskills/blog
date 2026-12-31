@@ -6,7 +6,7 @@ slug: trust-pages-and-parent-articles
 
 # A clearer, calmer site for parents: new information pages, real articles, and ads kept well away from children
 
-If you visited learnCoreSkills today you may have noticed a few quiet changes at the bottom of every page, and a new section in the blog. Behind them is one decision: the parts of this site that children use should be completely free of advertising, and the parts that parents read should tell you plainly who we are, what we collect, and why. This post explains what changed and what it means for you.
+If you visited Imki today you may have noticed a few quiet changes at the bottom of every page, and a new section in the blog. Behind them is one decision: the parts of this site that children use should be completely free of advertising, and the parts that parents read should tell you plainly who we are, what we collect, and why. This post explains what changed and what it means for you.
 
 **Three new pages, linked from every page.** At the bottom of each screen, in English and in French, you will now find *Privacy*, *About* and *Contact*. The privacy page says in plain language what the site does with information, and the answer is mostly "nothing": there are no accounts, and children's practice results stay in your own browser on your own device. It also names the few outside services involved, such as the host that serves the pages, the fonts, the measurement tool and the advertising, and explains what each does. The About page says who runs the site and how the articles are written. The Contact page gives a real address for questions, corrections and requests.
 

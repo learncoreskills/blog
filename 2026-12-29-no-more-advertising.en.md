@@ -7,7 +7,7 @@ reviewed: false
 
 # No more advertising
 
-learnCoreSkills now shows no advertising at all: not to children, and not to parents either. There is no ad on the home page, on the lists of skills or below the articles, and no message asking you to accept advertising cookies.
+Imki now shows no advertising at all: not to children, and not to parents either. There is no ad on the home page, on the lists of skills or below the articles, and no message asking you to accept advertising cookies.
 
 ## What changed
 

@@ -7,7 +7,7 @@ reviewed: false
 
 # Chacun peut maintenant aider à le construire
 
-learnCoreSkills a toujours été ouvert : tout le monde peut lire son code et ses leçons. À partir d'aujourd'hui, il y a aussi un chemin clair pour un enseignant, un parent ou un développeur qui veut ajouter un jeu ou corriger une phrase.
+Imki a toujours été ouvert : tout le monde peut lire son code et ses leçons. À partir d'aujourd'hui, il y a aussi un chemin clair pour un enseignant, un parent ou un développeur qui veut ajouter un jeu ou corriger une phrase.
 
 ## Un guide qui part de zéro
 
@@ -28,7 +28,7 @@ Les mêmes règles valent pour un travail réalisé avec l'aide d'un outil d'int
 
 ## Bon à savoir
 
-Le code est partagé sous une licence qui le garde ouvert, et les leçons sous une licence qui permet à d'autres de les réutiliser en citant leur origine. Les personnages et les dessins restent réservés : demandez avant d'en dessiner de nouveaux. Si vous remarquez un problème de sécurité ou de vie privée, écrivez à mail@learncoreskills.com plutôt que de le publier.
+Le code est partagé sous une licence qui le garde ouvert, et les leçons sous une licence qui permet à d'autres de les réutiliser en citant leur origine. Les personnages et les dessins restent réservés : demandez avant d'en dessiner de nouveaux. Si vous remarquez un problème de sécurité ou de vie privée, écrivez à mail@imki.org plutôt que de le publier.
 
 **Ce que vous pouvez faire.** Si vous enseignez ou si votre enfant est à l'école primaire et que vous voyez une question peu claire, ou une compétence qui n'a pas encore de bon jeu, dites-le-nous. Il n'est pas nécessaire de savoir programmer pour améliorer le site.
 
